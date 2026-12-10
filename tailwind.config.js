@@ -32,6 +32,10 @@ module.exports = {
         "parkinsans-bold": ["Parkinsans_700Bold"],
         "parkinsans-extraBold": ["Parkinsans_800ExtraBold"],
       },
+      boxShadow: {
+        shadow:
+          "0px 2px 2px hsla(0, 0%, 0%, 0.07), 0px 4px 4px hsla(0, 0%, 0%, 0.15)",
+      },
     },
   },
 

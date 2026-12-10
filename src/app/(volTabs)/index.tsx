@@ -1,7 +1,7 @@
 import VolTaskCard from "@/components/volTaskCard";
 import { ScrollView, View } from "react-native";
 
-export default function Index() {
+export default function tasks() {
   return (
     <View className="bg-bgLight100 flex-1">
       <View className="flex-1 mt-9 mb-7">
